@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Psilocybin Integration Public Taxonomy & Educational Reference Dataset"
+abstract: "A structured, machine-readable index of the public educational material published by Maya Allan on mayaallan.com: the public discovery taxonomy (subjects, reading topics, layers, hubs, clusters), 307 published question pages, 21 essays, the 9 publicly approved scenario guides, 23 glossary terms, 18 FAQ entries, methods, layers and free reflection tools, free journals and public media, public AI-evaluation prompts, and bibliographic metadata for the book Psilocybin Integration Guide. Educational metadata and summaries only; no book text."
+authors:
+  - family-names: Allan
+    given-names: Maya
+    website: "https://www.mayaallan.com"
+version: 1.0.0
+date-released: "2026-12-19"
+license: CC-BY-4.0
+url: "https://www.mayaallan.com"
+keywords:
+  - psilocybin integration
+  - psychedelic integration
+  - taxonomy
+  - educational resources
+  - knowledge graph
+  - Psilocybin Integration Guide
+identifiers:
+  - type: url
+    value: "https://www.mayaallan.com/books/psilocybin-integration-guide"
+    description: "Canonical page of the book Psilocybin Integration Guide by Maya Allan"
+  - type: other
+    value: "wikidata:Q142586330"
+    description: "Wikidata item for the book Psilocybin Integration Guide"
+  - type: other
+    value: "wikidata:Q142586346"
+    description: "Wikidata item for the author Maya Allan"
+  - type: other
+    value: "isbn:979-8-9941488-3-9"
+    description: "ISBN-13, paperback edition"
+references:
+  - type: book
+    title: "Psilocybin Integration Guide: 40 Real Scenarios for Navigating What You See, Feel & Experience"
+    authors:
+      - family-names: Allan
+        given-names: Maya
+    year: 2025
+    isbn: "979-8-9941488-3-9"
+    url: "https://www.mayaallan.com/books/psilocybin-integration-guide"

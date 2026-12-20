@@ -1,0 +1,92 @@
+{
+  "title": "Psilocybin Integration Guide",
+  "subtitle": "40 Real Scenarios for Navigating What You See, Feel & Experience",
+  "author": {
+    "name": "Maya Allan",
+    "role": "Author and Educator",
+    "url": "https://www.mayaallan.com",
+    "wikidata": "https://www.wikidata.org/wiki/Q142586346"
+  },
+  "publisher": "Maya Allan (self-published)",
+  "language": "en",
+  "first_edition": "December 2025",
+  "description": "Psilocybin Integration Guide is an educational resource in three parts: preparation and basics; the journey, with 40 real scenarios for guided, solo and group experiences; and deepening and integration afterward. It offers practical frameworks for reflection, integration, and self-inquiry. Its purpose is to open perception, deepen self-discovery, and invite readers to examine beliefs, identity, and how they understand their inner experiences. It is for educational purposes only.",
+  "short_description": "Psilocybin Integration Guide covers preparation before an experience, 40 real scenarios across guided, solo and group journeys, and reflection and integration afterward. Each scenario uses Description, Cause, Navigation, Lesson and Example. This is an educational, non-clinical book, not medical, legal or professional advice.",
+  "genre": [
+    "Self-Help",
+    "Body, Mind & Spirit",
+    "Spirituality"
+  ],
+  "keywords": [
+    "opening perception",
+    "inner freedom",
+    "self-understanding",
+    "readers preparing for and integrating psilocybin experiences",
+    "consciousness",
+    "self-discovery",
+    "self-inquiry",
+    "perception",
+    "identity",
+    "human experience",
+    "ego dissolution",
+    "shadow work",
+    "inner child",
+    "entity contact",
+    "cosmic consciousness",
+    "emotional release",
+    "fear",
+    "awakening",
+    "self-agency",
+    "transformation"
+  ],
+  "audience": "Readers exploring perception and self-discovery, including those preparing for and integrating psilocybin experiences",
+  "identifiers": {
+    "wikidata": "https://www.wikidata.org/wiki/Q142586330",
+    "amazon_asin": "B0G7JWDJYQ",
+    "isbn_13": {
+      "paperback": "979-8-9941488-3-9",
+      "hardcover": "979-8-9941488-5-3",
+      "ebook": "979-8-9941488-9-1"
+    }
+  },
+  "editions": [
+    {
+      "format": "Paperback",
+      "isbn_13": "979-8-9941488-3-9"
+    },
+    {
+      "format": "Hardcover",
+      "isbn_13": "979-8-9941488-5-3",
+      "page_count": 289
+    },
+    {
+      "format": "Ebook",
+      "isbn_13": "979-8-9941488-9-1"
+    }
+  ],
+  "bisac": [
+    {
+      "code": "OCC037000",
+      "label": "BODY, MIND & SPIRIT / Entheogens & Visionary Substances"
+    },
+    {
+      "code": "SEL032000",
+      "label": "SELF-HELP / Spiritual"
+    }
+  ],
+  "cover_image": "https://www.mayaallan.com/images/psilocybin-integration-guide-maya-allan-cover-2026-v2.jpg",
+  "url": "https://www.mayaallan.com/books/psilocybin-integration-guide",
+  "retailer_links": {
+    "amazon": "https://www.amazon.com/Psilocybin-Integration-Guide-Navigating-Experience/dp/B0G7JWDJYQ"
+  },
+  "author_profiles": [
+    "https://www.instagram.com/maya.allan.author/",
+    "https://x.com/MayaAllanAuthor",
+    "https://www.youtube.com/channel/UCO7COaDJ4t6W253C1k5knXA",
+    "https://www.goodreads.com/author/show/65134359.Maya_Allan",
+    "https://www.amazon.com/stores/author/B0G76975ST",
+    "https://openlibrary.org/authors/OL16288546A/Maya_Allan",
+    "https://www.wikidata.org/wiki/Q142586346"
+  ],
+  "note": "Bibliographic metadata only. This dataset does not contain the book text, the paid PDF, or unpublished scenarios."
+}

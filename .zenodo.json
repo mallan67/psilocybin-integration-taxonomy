@@ -1,0 +1,41 @@
+{
+  "title": "Psilocybin Integration Public Taxonomy & Educational Reference Dataset (v1.0.0)",
+  "upload_type": "dataset",
+  "description": "<p>A structured, machine-readable index of the public educational material published by Maya Allan on <a href=\"https://www.mayaallan.com\">mayaallan.com</a>, author of <a href=\"https://www.mayaallan.com/books/psilocybin-integration-guide\"><em>Psilocybin Integration Guide: 40 Real Scenarios for Navigating What You See, Feel &amp; Experience</em></a>.</p><p>The dataset contains the site's public discovery taxonomy (29 subjects, 93 reading topics, 7 layers, 16 hubs, 74 clusters), 307 published English question pages (question, short answer, topics, sources, canonical URL), 21 published essays, metadata and summaries for the 9 scenario guides approved for public release, 23 glossary terms, 18 FAQ entries, methods, layers and free reflection tools, free reflection journals and public media pages, 44 public AI-evaluation prompts, and bibliographic metadata for the book.</p><p>It contains educational metadata and summaries only: no book text, no paid PDF, and no scenarios that are not publicly released. Educational, non-clinical material; not medical advice.</p>",
+  "creators": [
+    {
+      "name": "Allan, Maya",
+      "affiliation": "mayaallan.com"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "psilocybin integration",
+    "psychedelic integration",
+    "taxonomy",
+    "educational resources",
+    "knowledge graph",
+    "Psilocybin Integration Guide",
+    "Maya Allan"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.mayaallan.com",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.mayaallan.com/books/psilocybin-integration-guide",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.mayaallan.com/discovery.json",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}
