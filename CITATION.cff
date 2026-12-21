@@ -6,6 +6,7 @@ abstract: "A structured, machine-readable index of the public educational materi
 authors:
   - family-names: Allan
     given-names: Maya
+    orcid: "https://orcid.org/0009-0002-4281-1971"
     website: "https://www.mayaallan.com"
 version: 1.0.0
 date-released: "2026-12-19"
