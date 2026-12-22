@@ -9,9 +9,10 @@ authors:
     orcid: "https://orcid.org/0009-0002-4281-1971"
     website: "https://www.mayaallan.com"
 version: 1.0.0
-date-released: "2026-12-19"
+# Snapshot date: 2026-12-19. Set date-released when a release is actually published.
 license: CC-BY-4.0
 url: "https://www.mayaallan.com"
+repository: "https://github.com/mallan67/psilocybin-integration-taxonomy"
 keywords:
   - psilocybin integration
   - psychedelic integration
