@@ -36,7 +36,7 @@ configs:
 
 # Psilocybin Integration Public Taxonomy & Educational Reference Dataset (v1.0.0)
 
-**Release status:** the December 22, 2026 snapshot is prepared for version 1.0.0, with taxonomy and question records refreshed from live public sources. No GitHub release, Zenodo DOI, or Hugging Face dataset has been published yet. The canonical live inventory is [discovery.json](https://www.mayaallan.com/discovery.json) and the [English sitemap](https://www.mayaallan.com/sitemap-en.xml). A versioned archival release is a snapshot, not a separate live source.
+**Release status:** the December 22, 2026 snapshot is prepared for version 1.0.0, with taxonomy and question records refreshed from live public sources. The version is archived via the [GitHub release](https://github.com/mallan67/psilocybin-integration-taxonomy/releases/tag/v1.0.0); Zenodo archival status and DOI are recorded on the release page when confirmed. The canonical live inventory is [discovery.json](https://www.mayaallan.com/discovery.json) and the [English sitemap](https://www.mayaallan.com/sitemap-en.xml). A versioned archival release is a snapshot, not a separate live source.
 
 A structured, machine-readable index of the **public educational material** published by Maya Allan on [mayaallan.com](https://www.mayaallan.com), author of [*Psilocybin Integration Guide: 40 Real Scenarios for Navigating What You See, Feel & Experience*](https://www.mayaallan.com/books/psilocybin-integration-guide).
 
