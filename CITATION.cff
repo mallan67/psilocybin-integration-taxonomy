@@ -2,14 +2,14 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "Psilocybin Integration Public Taxonomy & Educational Reference Dataset"
-abstract: "A structured, machine-readable index of the public educational material published by Maya Allan on mayaallan.com: the public discovery taxonomy (subjects, reading topics, layers, hubs, clusters), 307 published question pages, 21 essays, the 9 publicly approved scenario guides, 23 glossary terms, 18 FAQ entries, methods, layers and free reflection tools, free journals and public media, public AI-evaluation prompts, and bibliographic metadata for the book Psilocybin Integration Guide. Educational metadata and summaries only; no book text."
+abstract: "A structured, machine-readable index of the public educational material published by Maya Allan on mayaallan.com: the public discovery taxonomy (subjects, reading topics, layers, hubs, clusters), 317 published question pages, 21 essays, the 9 publicly approved scenario guides, 23 glossary terms, 18 FAQ entries, methods, layers and free reflection tools, free journals and public media, public AI-evaluation prompts, and bibliographic metadata for the book Psilocybin Integration Guide. Educational metadata and summaries only; no book text."
 authors:
   - family-names: Allan
     given-names: Maya
     orcid: "https://orcid.org/0009-0002-4281-1971"
     website: "https://www.mayaallan.com"
 version: 1.0.0
-# Snapshot date: 2026-12-19. Set date-released when a release is actually published.
+# Snapshot date: 2026-12-22. Set date-released when a release is actually published.
 license: CC-BY-4.0
 url: "https://www.mayaallan.com"
 repository: "https://github.com/mallan67/psilocybin-integration-taxonomy"

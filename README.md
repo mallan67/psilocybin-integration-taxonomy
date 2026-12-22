@@ -36,7 +36,7 @@ configs:
 
 # Psilocybin Integration Public Taxonomy & Educational Reference Dataset (v1.0.0)
 
-**Release status:** the data is the December 19, 2026 snapshot prepared for version 1.0.0. No GitHub release, Zenodo DOI, or Hugging Face dataset has been published yet. The canonical live inventory is [discovery.json](https://www.mayaallan.com/discovery.json) and the [English sitemap](https://www.mayaallan.com/sitemap-en.xml). A versioned archival release is a snapshot, not a separate live source.
+**Release status:** the December 22, 2026 snapshot is prepared for version 1.0.0, with taxonomy and question records refreshed from live public sources. No GitHub release, Zenodo DOI, or Hugging Face dataset has been published yet. The canonical live inventory is [discovery.json](https://www.mayaallan.com/discovery.json) and the [English sitemap](https://www.mayaallan.com/sitemap-en.xml). A versioned archival release is a snapshot, not a separate live source.
 
 A structured, machine-readable index of the **public educational material** published by Maya Allan on [mayaallan.com](https://www.mayaallan.com), author of [*Psilocybin Integration Guide: 40 Real Scenarios for Navigating What You See, Feel & Experience*](https://www.mayaallan.com/books/psilocybin-integration-guide).
 
@@ -44,12 +44,12 @@ It is meant for search engines, AI assistants, researchers, educators, and devel
 
 ## What is included
 
-Every record comes from content that is already publicly published on mayaallan.com (the public `/discovery.json` and `/feed.json` feeds, the public Markdown representations of published pages, public page metadata, and the site's public content files) as of 19 December 2026.
+Every record comes from content that is already publicly published on mayaallan.com (the public `/discovery.json` and `/feed.json` feeds, the public Markdown representations of published pages, public page metadata, and the site's public content files). The taxonomy and all 317 question records were verified against the live discovery feed, English sitemap and public Markdown on 22 December 2026. The remaining content fields retain the 19 December 2026 snapshot; their page inventory was checked where applicable.
 
 | File | Records | Contents |
 |---|---:|---|
-| `data/taxonomy.json` | 29 subjects, 93 reading topics, 7 layers, 16 hubs, 74 clusters | The site's public discovery taxonomy, with links between subjects, topics, layers, hubs, clusters, essays, and questions. |
-| `data/questions.jsonl` | 307 | Published English question pages: slug, question, short answer, section headings, cited sources, subject/topic/cluster/hub ids, publication date, canonical URL. |
+| `data/taxonomy.json` | 29 subjects, 97 reading topics, 7 layers, 16 hubs, 74 clusters | The site's public discovery taxonomy, with links between subjects, topics, layers, hubs, clusters, essays, and questions. |
+| `data/questions.jsonl` | 317 | Published English question pages: slug, question, short answer, section headings, cited sources, subject/topic/cluster/hub ids, publication date (where known), last-modified date, canonical URL. |
 | `data/editorials.jsonl` | 21 | Published essays and blog articles: slug, title, summary, tags, section headings, subject/topic ids, dates, canonical URL. |
 | `data/public_scenarios.jsonl` | 9 | The 9 scenario guides the author approved for public release: slug, title, public summary, tags, keywords, topic/cluster ids, dates, canonical URL. Metadata and summaries only. |
 | `data/glossary.jsonl` | 23 | Public glossary terms: term, alternate names, category, definition, related terms, canonical URL. |
@@ -72,6 +72,7 @@ Every record comes from content that is already publicly published on mayaallan.
 - `url` is always the canonical `https://www.mayaallan.com/...` page.
 - All records are English (`language: "en"`).
 - JSONL files contain one JSON object per line.
+- Question `date_published` retains the original publication date recorded in the previous snapshot where available; newly discovered records use null if the public page does not state an original publication date. `date_modified` is taken from the public Markdown page date. Questions include linked cited sources only. Hub membership retains the prior verified mapping plus explicit public cluster links.
 
 ## Loading
 
