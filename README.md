@@ -38,7 +38,7 @@ configs:
 
 **Release status:** the December 22, 2026 snapshot is prepared for version 1.0.0, with taxonomy and question records refreshed from live public sources. Published December 22, 2026: [GitHub v1.0.0 release](https://github.com/mallan67/psilocybin-integration-taxonomy/releases/tag/v1.0.0) and [Zenodo version DOI 10.5281/zenodo.25522898](https://doi.org/10.5281/zenodo.25522898). The [concept DOI 10.5281/zenodo.25522897](https://doi.org/10.5281/zenodo.25522897) identifies all versions. The canonical live inventory is [discovery.json](https://www.mayaallan.com/discovery.json) and the [English sitemap](https://www.mayaallan.com/sitemap-en.xml). A versioned archival release is a snapshot, not a separate live source.
 
-A structured, machine-readable index of the **public educational material** published by Maya Allan on [mayaallan.com](https://www.mayaallan.com), author of [*Psilocybin Integration Guide: 40 Real Scenarios for Navigating What You See, Feel & Experience*](https://www.mayaallan.com/books/psilocybin-integration-guide).
+A structured, machine-readable index of the **public educational material** published by Maya Allan on [mayaallan.com](https://www.mayaallan.com/?utm_source=github&utm_medium=referral&utm_campaign=taxonomy-v1&utm_content=author-intro), author of [*Psilocybin Integration Guide: 40 Real Scenarios for Navigating What You See, Feel & Experience*](https://www.mayaallan.com/books/psilocybin-integration-guide?utm_source=github&utm_medium=referral&utm_campaign=taxonomy-v1&utm_content=book-intro).
 
 It is meant for search engines, AI assistants, researchers, educators, and developers who want a clean map of the site's public taxonomy, questions, essays, glossary, FAQs, reflection tools, journals, and media, with canonical links back to each page.
 
@@ -116,8 +116,9 @@ See also [CITATION.cff](./CITATION.cff).
 
 ## Links
 
-- Author website: <https://www.mayaallan.com>
-- Book: [*Psilocybin Integration Guide*](https://www.mayaallan.com/books/psilocybin-integration-guide)
+- Author website: [mayaallan.com](https://www.mayaallan.com/?utm_source=github&utm_medium=referral&utm_campaign=taxonomy-v1&utm_content=author-links)
+- Book: [*Psilocybin Integration Guide*](https://www.mayaallan.com/books/psilocybin-integration-guide?utm_source=github&utm_medium=referral&utm_campaign=taxonomy-v1&utm_content=book-links)
+- Developer documentation: [Live public discovery interfaces](https://www.mayaallan.com/developers?utm_source=github&utm_medium=referral&utm_campaign=taxonomy-v1&utm_content=developer-links)
 - Public discovery taxonomy: <https://www.mayaallan.com/discovery.json>
 - Public MCP connector: <https://www.mayaallan.com/connector>
 - Book on Wikidata: [Q142586330](https://www.wikidata.org/wiki/Q142586330) · Author on Wikidata: [Q142586346](https://www.wikidata.org/wiki/Q142586346)
